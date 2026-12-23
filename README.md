@@ -1,6 +1,6 @@
 # Hi 👋 I'm Tetiana
 
-💻 Front-end Developer | React | TypeScript | JavaScript | Tailwind | Sass
+💻 Front-end Developer | React | Angular | TypeScript | JavaScript | Tailwind | Sass
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fd-tetiana-sobolieva/)
 [![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tetiana.sobolieva.s@gmail.com)
@@ -9,15 +9,21 @@
 
 ## 🚀 About Me
 
-Frontend Developer passionate about crafting modern web applications using React and TypeScript. I enjoy turning ideas into intuitive, responsive interfaces and building solutions that deliver a great user experience.
-
-Currently growing as a Full-Stack Developer by focusing on backend technologies such as Node.js, Express.js, and MongoDB, while exploring scalable architectures, REST APIs, and best practices for modern web development.
+Junior Frontend Developer specializing in React and TypeScript, with hands-on experience building responsive web
+applications, e-commerce functionality, and interactive dashboards.
+Experienced in React Hooks, Context API, REST API integration, JavaScript, and modern frontend development
+tools. Completed FullStack development training at Mate Academy and collaborated with a team of six developers
+on an e-commerce application.
+Holds a Master's degree in Engineering and brings 19 years of B2B technical experience, including problem-solving,
+client communication, and cross-functional collaboration
 
 ## 🛠 Skills
 
 **Languages:** TypeScript · JavaScript  
 
-**Frontend:** React · Redux · HTML5 · CSS3 · Sass (SCSS) · BEM · Tailwind CSS · Bootstrap · jQuery  
+**Frontend:** React · Angular · HTML5 · CSS3 · Sass (SCSS) · BEM · Tailwind CSS · Bootstrap · jQuery
+
+**Backend:** Node.js · Express · REST API
 
 **Tools:** Git · GitHub · Vite · Babel · ESLint · Prettier · Figma  
 
@@ -48,6 +54,22 @@ Supports task creation, deletion, completion toggling, and filtering by status.
 💻 [GitHub Code](https://github.com/TetianaSobolieva/Todo-app)
 <br>
 <br>
+### ✅ Task & Workflow Management Dashboard (Angular/RxJS)
+
+**Technologies:** Angular, TypeScript, RxJS, HTML5, SCSS
+
+Developed a task management application with CRUD functionality
+Implemented task priorities, completion status, sorting, and filtering
+Integrated REST API endpoints using Angular HttpClient and RxJS
+Created reusable Angular components and form handling
+Deployed the application using GitHub Pages
+
+🔗 [Demo](https://tetianasobolieva.github.io/todo-app-angular/)
+💻 [GitHub Code](https://github.com/TetianaSobolieva/todo-app-angular)
+<br>
+<br>
+
+
 ### Nothing - Landing Page
 **Technologies:** HTML5 · CSS3 / SCSS · Parcel
 
